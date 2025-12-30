@@ -1,0 +1,21 @@
+body {
+  margin: 0;
+  font-family: Comic Sans MS, cursive;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4, #a1c4fd);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.password-box, .content {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  width: 300px;
+}
+
+.hidden {
+  display: none;
+}
